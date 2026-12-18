@@ -1,0 +1,31 @@
+{
+  "name": "kinokadr",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "node scripts/build.mjs",
+    "preview": "nuxt preview",
+    "build:sites": "node scripts/build-sites.mjs",
+    "test": "node --test tests/local-library.test.mjs",
+    "typecheck": "nuxt typecheck",
+    "test:integration": "node --test tests/server.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "nuxt": "3.21.11",
+    "vue": "3.5.46",
+    "vue-router": "4.6.5"
+  },
+  "engines": {
+    "node": "^22.22.0 || >=24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "~5.9.3",
+    "vue-tsc": "^3.4.1"
+  }
+}

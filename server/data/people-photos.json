@@ -1,0 +1,800 @@
+{
+  "mcconaughey": {
+    "photo": "/people/mcconaughey.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_2022.jpg",
+    "photoAuthor": "The White House",
+    "photoLicense": "Public domain"
+  },
+  "hathaway": {
+    "photo": "/people/hathaway.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "chalamet": {
+    "photo": "/people/chalamet.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "zendaya": {
+    "photo": "/people/zendaya.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dicaprio": {
+    "photo": "/people/dicaprio.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+    "photoAuthor": "Raph_PH",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "gordon-levitt": {
+    "photo": "/people/gordon-levitt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Joseph_Gordon_Levitt_Sundance_Film_Festival_2026_(cropped).jpg",
+    "photoAuthor": "Colleen Sturtevant",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "fiennes": {
+    "photo": "/people/fiennes.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ConclaveBFILFF101024_(16_of_44)_(54062064271)_(cropped).jpg",
+    "photoAuthor": "Raph_PH",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "revolori": {
+    "photo": "/people/revolori.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tony_Revolori_by_Gage_Skidmore.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "song": {
+    "photo": "/people/song.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Song_Gangho_2016.jpg",
+    "photoAuthor": "Ministry of Information and Broadcasting",
+    "photoLicense": "GODL-India",
+    "photoLicenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  },
+  "choi": {
+    "photo": "/people/choi.png",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:211227_%EC%B5%9C%EC%9A%B0%EC%8B%9D.png",
+    "photoAuthor": "프레쉬 코리아",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "teller": {
+    "photo": "/people/teller.png",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Miles_Teller_TIFF_2025_(3x4_cropped).png",
+    "photoAuthor": "JoshPopov",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "simmons": {
+    "photo": "/people/simmons.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:JK_Simmons_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+    "photoAuthor": "Jay Dixit",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bale": {
+    "photo": "/people/bale.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ledger": {
+    "photo": "/people/ledger.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Heath_Ledger_(2).jpg",
+    "photoAuthor": "Howie",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "adams": {
+    "photo": "/people/adams.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Amy_Adams_at_the_2024_Toronto_International_Film_Festival._03_(cropped).jpg",
+    "photoAuthor": "Sara Komatsu",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "renner": {
+    "photo": "/people/renner.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jeremy_Renner_at_TIFF_2025_(cropped).jpg",
+    "photoAuthor": "Max Surprenant",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pitt": {
+    "photo": "/people/pitt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "norton": {
+    "photo": "/people/norton.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ed_Norton_and_Shauna_Robertson_TIFF_2025_(cropped).jpg",
+    "photoAuthor": "Max Surprenant",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "ferguson": {
+    "photo": "/people/ferguson.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Rebecca_Ferguson_A_House_of_Dynamite-67_(cropped2).jpg",
+    "photoAuthor": "Bryan Berlin",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gosling": {
+    "photo": "/people/gosling.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg",
+    "photoAuthor": "Raph_PH",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "ford": {
+    "photo": "/people/ford.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg",
+    "photoAuthor": "Kevin Paul",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "skerritt": {
+    "photo": "/people/skerritt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tom_Skerritt_at_the_2024_Chicago_Comic_and_Entertainment_Exposition.jpg",
+    "photoAuthor": "Chris Roth",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "wright": {
+    "photo": "/people/wright.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Robin_Wright_Cannes_2017.jpg",
+    "photoAuthor": "Georges Biard",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "robbins": {
+    "photo": "/people/robbins.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tim_Robbins_(Berlin_Film_Festival_2013).jpg",
+    "photoAuthor": "Siebbi",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "freeman": {
+    "photo": "/people/freeman.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+    "photoAuthor": "U.S. Secretary of Defense",
+    "photoLicense": "Public domain"
+  },
+  "hardy": {
+    "photo": "/people/hardy.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tom_Hardy_by_Gage_Skidmore_in_2018.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "theron": {
+    "photo": "/people/theron.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "burtt": {
+    "photo": "/people/burtt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ben_Burtt_Celebration_Europe_II.jpg",
+    "photoAuthor": "Jo!Hannes",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "carrey": {
+    "photo": "/people/carrey.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+    "photoAuthor": "SHOWTIME",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "linney": {
+    "photo": "/people/linney.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Laura_Linney_Berlinale_2017.jpg",
+    "photoAuthor": "Maximilian Bühn",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "baisho": {
+    "photo": "/people/baisho.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chieko_Baish%C5%8D_at_the_Tokyo_International_Film_Festival_2019_(49013476248)_(cropped).jpg",
+    "photoAuthor": "Dick Thomas Johnson from Tokyo, Japan",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "kimura": {
+    "photo": "/people/kimura.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Takuya_Kimura_January_2023.jpg",
+    "photoAuthor": "厚生労働省",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "chase": {
+    "photo": "/people/chase.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Daveigh_Chase_LF_adjusted.jpg",
+    "photoAuthor": "derivative work: Tabercil (talk)\nDaveigh_Chase_LF.jpg: lukeford.net",
+    "photoLicense": "CC BY-SA 2.5",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "marsden": {
+    "photo": "/people/marsden.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jason_Marsden_(53284383342).jpg",
+    "photoAuthor": "Pedro Rivera for Galaxy Con",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "stone": {
+    "photo": "/people/stone.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "murphy": {
+    "photo": "/people/murphy.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_(cropped).jpg",
+    "photoAuthor": "Netflix",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "blunt": {
+    "photo": "/people/blunt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
+    "photoAuthor": "Kevin Paul",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "jackman": {
+    "photo": "/people/jackman.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg",
+    "photoAuthor": "Bryan Berlin",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "reeves": {
+    "photo": "/people/reeves.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+    "photoAuthor": "Gabriel Hutchinson",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "moss": {
+    "photo": "/people/moss.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Carrie-Anne_Moss_at_2026_Toronto_International_Film_Festival_-_%22YAGA%22_Premiere_14-2.jpg",
+    "photoAuthor": "Gabriel Hutchinson",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "weaver": {
+    "photo": "/people/weaver.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+    "photoAuthor": "Desmond Herzfelder",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "travolta": {
+    "photo": "/people/travolta.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:John_Travolta_in_2024_(cropped).jpg",
+    "photoAuthor": "RON RAFFETY",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "jackson-actor": {
+    "photo": "/people/jackson-actor.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg",
+    "photoAuthor": "Philip Romano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wood": {
+    "photo": "/people/wood.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Elijah_Wood_(55223197178)_(cropped).jpg",
+    "photoAuthor": "Miguel Discart & Kiri Karma",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mckellen": {
+    "photo": "/people/mckellen.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:SDCC13_-_Ian_McKellen.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "hanks": {
+    "photo": "/people/hanks.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+    "photoAuthor": "Raph_PH",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "garlin": {
+    "photo": "/people/garlin.png",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jeff_Garlin_2024_Curb_Your_Enthusiasm_premiere_(cropped).png",
+    "photoAuthor": "HBO",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "chastain": {
+    "photo": "/people/chastain.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jessica_Chastain-64631_(cropped).jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "foy": {
+    "photo": "/people/foy.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mackenzie_Foy_Cannes_2015.jpg",
+    "photoAuthor": "Georges Biard",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "caine": {
+    "photo": "/people/caine.png",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Michael_Caine_1967_further_crop.tif",
+    "photoAuthor": "",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "bardem": {
+    "photo": "/people/bardem.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg",
+    "photoAuthor": "Sarran Hamilton",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "brolin": {
+    "photo": "/people/brolin.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Josh_Brolin_TIFF_2025_(cropped).jpg",
+    "photoAuthor": "Max Surprenant",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "page": {
+    "photo": "/people/page.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ElliotPage-byPhilipRomano2.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "watanabe": {
+    "photo": "/people/watanabe.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ken_Watanabe_20220615.jpg",
+    "photoAuthor": "在ロサンゼルス日本国総領事館\n\nConsulate-General of Japan in Los Angeles",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "ronan": {
+    "photo": "/people/ronan.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MKr349648_Saoirse_Ronan_(The_Outrun%2C_Berlinale_2024).jpg",
+    "photoAuthor": "Martin Kraft",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "brody": {
+    "photo": "/people/brody.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:AdrienBrody-byPhilipRomano.jpg",
+    "photoAuthor": "PhilipRomanoPhoto",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dafoe": {
+    "photo": "/people/dafoe.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Willem_Dafoe_at_78th_Locarno_Film_Festival_(cropped).jpg",
+    "photoAuthor": "Kalai Ramu",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pleshette": {
+    "photo": "/people/pleshette.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Suzanne_Pleshette_NY_Sunday_News_1963.jpg",
+    "photoAuthor": "New York Daily News Color Studio",
+    "photoLicense": "Public domain"
+  },
+  "holly": {
+    "photo": "/people/holly.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:WW_Chicago_2012_-_Lauren_Holly_01_(7785748370).jpg",
+    "photoAuthor": "GabboT",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "chiklis": {
+    "photo": "/people/chiklis.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chiklis.jpg",
+    "photoAuthor": "ChiksWiki",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lee-sun-kyun": {
+    "photo": "/people/lee-sun-kyun.png",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lee_Seon-gun_in_Oct_2018.png",
+    "photoAuthor": "Kinocine",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cho-yeo-jeong": {
+    "photo": "/people/cho-yeo-jeong.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Cho_Yeo-jeong_at_the_2026_New_York_Film_Festival_01_(cropped).jpg",
+    "photoAuthor": "LR.127",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "park-so-dam": {
+    "photo": "/people/park-so-dam.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parksodam_panthom2023.jpg",
+    "photoAuthor": "Lolo",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "reiser": {
+    "photo": "/people/reiser.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Paul_Reiser_by_Gage_Skidmore_2.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "benoist": {
+    "photo": "/people/benoist.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Melissa_Benoist_(48477063086)_(cropped).jpg",
+    "photoAuthor": "Gage Skidmore from Peoria, AZ, United States of America",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "stowell": {
+    "photo": "/people/stowell.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Austin_Stowell-DolphinTale_(cropped).jpg",
+    "photoAuthor": "Jennifer Robertson, Alcon Entertainment",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "oldman": {
+    "photo": "/people/oldman.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gary_Oldman_(13925515511)_(cropped).jpg",
+    "photoAuthor": "Gage Skidmore from Peoria, AZ, United States of America",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "eckhart": {
+    "photo": "/people/eckhart.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Aaron_Eckhart_(29830286295)_(cropped).jpg",
+    "photoAuthor": "Dick Thomas Johnson from Tokyo, Japan",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "whitaker": {
+    "photo": "/people/whitaker.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Forest_Whitaker_TIFF_2026_02_(cropped).jpg",
+    "photoAuthor": "Marlene Landu",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "stuhlbarg": {
+    "photo": "/people/stuhlbarg.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MichaelStuhlbarg-byPhilipRomano.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tzi-ma": {
+    "photo": "/people/tzi-ma.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tzi_Ma_(28212965079).jpg",
+    "photoAuthor": "Gordon  Correll",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "bonham-carter": {
+    "photo": "/people/bonham-carter.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MerchantIvoryCurzMayfair201124_(16_of_28)_(54154554145)_(cropped).jpg",
+    "photoAuthor": "Raph_PH",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "meat-loaf": {
+    "photo": "/people/meat-loaf.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Meatloaf_1971_(cropped).JPG",
+    "photoAuthor": "Ronden Talent Management",
+    "photoLicense": "Public domain"
+  },
+  "leto": {
+    "photo": "/people/leto.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jared_Leto_by_Gage_Skidmore_2.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "isaac": {
+    "photo": "/people/isaac.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg",
+    "photoAuthor": "LucaFazPhoto",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "momoa": {
+    "photo": "/people/momoa.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jason_Momoa_(43055621224)_(cropped).jpg",
+    "photoAuthor": "Gage Skidmore from Peoria, AZ, United States of America",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "de-armas": {
+    "photo": "/people/de-armas.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ana_de_Armas_(54462619561)_(cropped_3).jpg",
+    "photoAuthor": "Gage Skidmore from Surprise, AZ, United States of America",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "hoeks": {
+    "photo": "/people/hoeks.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sylvia_Hoeks_(36201224545)_cropped.jpg",
+    "photoAuthor": "Gage Skidmore from Peoria, AZ, United States of America",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "legend": {
+    "photo": "/people/legend.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:JohnLegend-byPhilipRomano.jpg",
+    "photoAuthor": "PhilipRomanoPhoto",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dewitt": {
+    "photo": "/people/dewitt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Rosemarie_Dewitt_at_the_2026_Cannes_Film_Festival_(cropped).jpg",
+    "photoAuthor": "Gabriel Hutchinson",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wittrock": {
+    "photo": "/people/wittrock.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Finn_Wittrock.jpg",
+    "photoAuthor": "Colleen Sturtevant",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "downey": {
+    "photo": "/people/downey.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "damon": {
+    "photo": "/people/damon.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pugh": {
+    "photo": "/people/pugh.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
+    "photoAuthor": "Marlene Landu",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "johansson": {
+    "photo": "/people/johansson.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bowie": {
+    "photo": "/people/bowie.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg",
+    "photoAuthor": "Adam Bielawski",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "fishburne": {
+    "photo": "/people/fishburne.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Laurence_Fishburne_at_53rd_Saturn_Awards_2026.jpg",
+    "photoAuthor": "Kevin Paul",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "weaving": {
+    "photo": "/people/weaving.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Hugo_Weaving_2014.jpg",
+    "photoAuthor": "Siebbi",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pantoliano": {
+    "photo": "/people/pantoliano.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:JoePantolianoFeb2009_(cropped).jpg",
+    "photoAuthor": "Justin Hoch photographing for Hudson Union Society",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "hurt": {
+    "photo": "/people/hurt.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:John_Hurt_at_the_2009_Tribeca_Film_Festival.jpg",
+    "photoAuthor": "David Shankbone",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "holm": {
+    "photo": "/people/holm.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ian_Holm.jpg",
+    "photoAuthor": "CossieMoJo at English Wikipedia",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "stanton-actor": {
+    "photo": "/people/stanton-actor.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:HarryDeanStanton-1.jpg",
+    "photoAuthor": "charlie llewellin",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "thurman": {
+    "photo": "/people/thurman.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:UmaThurman-byPhilipRomano.jpg",
+    "photoAuthor": "PhilipRomanoPhoto",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "willis": {
+    "photo": "/people/willis.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "rhames": {
+    "photo": "/people/rhames.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ving_Rhames_2010_(4710601891)_(cropped).jpg",
+    "photoAuthor": "Chris Yarzab",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "mortensen": {
+    "photo": "/people/mortensen.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Viggo_Mortensen%2C_director_y_actor%2C_en_AWFF_2024_(cropped).jpg",
+    "photoAuthor": "",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "astin": {
+    "photo": "/people/astin.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sean_Astin_Dragon_Con_September_4_2026_2386.jpg",
+    "photoAuthor": "John Manard",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bloom": {
+    "photo": "/people/bloom.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Orlando_Bloom-9047_(cropped).jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "field": {
+    "photo": "/people/field.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sally_Field_-_Grauman's_Egyptian_Theatre_-_Norma_Rae.jpg",
+    "photoAuthor": "Kevin Paul",
+    "photoLicense": "CC BY 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "williamson": {
+    "photo": "/people/williamson.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mykelti_Williamson_(31627443022).jpg",
+    "photoAuthor": "Greg2600",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "gunton": {
+    "photo": "/people/gunton.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bob_Gunton%2C_1963_senior_photo.jpg",
+    "photoAuthor": "Mater Dei High School (Santa Ana, California)",
+    "photoLicense": "Public domain"
+  },
+  "sadler": {
+    "photo": "/people/sadler.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:William_Sadler_in_2026.jpg",
+    "photoAuthor": "Carolynfulton2021",
+    "photoLicense": "CC0",
+    "photoLicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "brown": {
+    "photo": "/people/brown.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Clancy_Brown_by_Gage_Skidmore_2.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "hoult": {
+    "photo": "/people/hoult.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Nicholas_Hoult-67849_(cropped).jpg",
+    "photoAuthor": "Harald Krichel",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "keays-byrne": {
+    "photo": "/people/keays-byrne.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Hugh_Keays-Byrne_2019_(32175116127)_cropped.jpg",
+    "photoAuthor": "zombieite",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "huntington-whiteley": {
+    "photo": "/people/huntington-whiteley.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Rosie_Huntington-Whiteley_at_82nd_Venice_International_Film_Festival-2_(cropped2).jpg",
+    "photoAuthor": "LucaFazPhoto",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ratzenberger": {
+    "photo": "/people/ratzenberger.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:John_Ratzenberger_(27978487885)_(cropped).jpg",
+    "photoAuthor": "Gage Skidmore from Surprise, AZ, United States of America",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "willard": {
+    "photo": "/people/willard.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:FredWillardApr08.jpg",
+    "photoAuthor": "Guy Viau",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "harris": {
+    "photo": "/people/harris.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:EdHarris-byPhilipRomano.jpg",
+    "photoAuthor": "PhilipRomano",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mcelhone": {
+    "photo": "/people/mcelhone.png",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Natascha_McElhone_2014_1.png",
+    "photoAuthor": "Three Degrees West Productions",
+    "photoLicense": "CC BY 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "miwa": {
+    "photo": "/people/miwa.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Akihiro_Miwa_%E7%BE%8E%E8%BC%AA_%E6%98%8E%E5%AE%8F.jpg",
+    "photoAuthor": "Kyodo News (uploader: All credit to his author.)",
+    "photoLicense": "Public domain"
+  },
+  "kamiki": {
+    "photo": "/people/kamiki.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ryunosuke_Kamiki_and_Minami_Hamabe_at_NYFF_2026_04_(cropped).jpg",
+    "photoAuthor": "Dodoeggs",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sinise": {
+    "photo": "/people/sinise.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gary_Sinise_2026_(cropped).jpg",
+    "photoAuthor": "U.S. Air Force photo by Airman 1st Class Adam Enbal",
+    "photoLicense": "Public domain"
+  },
+  "emmerich": {
+    "photo": "/people/emmerich.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Noah_Emmerich_(25850681395)_(cropped).jpg",
+    "photoAuthor": "Greg2600",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "crystal": {
+    "photo": "/people/crystal.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Billy_Crystal_by_Gage_Skidmore.jpg",
+    "photoAuthor": "Gage Skidmore",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+}
